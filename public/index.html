@@ -16,17 +16,16 @@
           <h1 id="app-title">Page Pulse</h1>
         </div>
 
-        <form class="audit-form" id="audit-form">
+        <form class="audit-form" id="audit-form" novalidate>
           <label for="url-input">URL to audit</label>
           <div class="input-row">
             <input
               id="url-input"
               name="url"
-              type="url"
+              type="text"
               inputmode="url"
               placeholder="https://example.com"
               autocomplete="url"
-              required
             >
             <button type="submit" id="submit-button">Audit</button>
           </div>
