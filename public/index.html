@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page Pulse</title>
+    <meta name="description" content="Audit a URL for basic page metadata, headings, images, and word count.">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="audit-panel" aria-labelledby="app-title">
+        <div class="intro">
+          <p class="eyebrow">URL audit tool</p>
+          <h1 id="app-title">Page Pulse</h1>
+        </div>
+
+        <form class="audit-form" id="audit-form">
+          <label for="url-input">URL to audit</label>
+          <div class="input-row">
+            <input
+              id="url-input"
+              name="url"
+              type="url"
+              inputmode="url"
+              placeholder="https://example.com"
+              autocomplete="url"
+              required
+            >
+            <button type="submit" id="submit-button">Audit</button>
+          </div>
+        </form>
+
+        <div class="status" id="status" role="status" aria-live="polite"></div>
+        <section class="report" id="report" aria-label="Audit report" hidden></section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a href="https://digitalheroesco.com" target="_blank" rel="noreferrer">Built for Digital Heroes Training Task</a>
+    </footer>
+  </body>
+</html>
